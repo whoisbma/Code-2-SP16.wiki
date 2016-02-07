@@ -9,3 +9,4 @@ Yumeng Wang    | yumengwang03    | http://yumengwang03.github.io/
 Mana Jhaveri   | manajhaveri    | http://manajhaveri.github.io/
 Solenne Tadros | solennetadros | http://solennetadros.github.io/
 Hasibe Erdemir | haserde        | http://haserde.github.io/
+Gentry Demchak | deevolutionism | http://deevolutionism.github.com.io/

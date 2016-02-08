@@ -11,3 +11,4 @@ Solenne Tadros | solennetadros | http://solennetadros.github.io/
 Hasibe Erdemir | haserde        | http://haserde.github.io/
 Gentry Demchak | deevolutionism | http://deevolutionism.github.io/
 Christina Goefron | cgoefron    | http://cgoefron.github.io/
+Cameron Priestley | campriest | http://campriest.github.io/

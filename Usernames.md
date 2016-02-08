@@ -13,3 +13,4 @@ Gentry Demchak | deevolutionism | http://deevolutionism.github.io/
 Christina Goefron | cgoefron    | http://cgoefron.github.io/
 Cameron Priestley | campriest | http://campriest.github.io/
 Shiqi Shen     | shiqishen       | http://shiqishen.github.io
+James Shih     | jimmyadg     |http://jimmyadg.github.io

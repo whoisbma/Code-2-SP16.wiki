@@ -15,3 +15,4 @@ Cameron Priestley | campriest | http://campriest.github.io/
 Shiqi Shen     | shiqishen       | http://shiqishen.github.io
 James Shih     | jimmyadg     |http://jimmyadg.github.io
 Li Yang     | yangl395     |http://yangl395.github.io
+Luis Huiza    | levitaar | https://github.com/Levitaar/levitaar.github.io.git

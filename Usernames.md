@@ -16,3 +16,4 @@ Shiqi Shen     | shiqishen       | http://shiqishen.github.io
 James Shih     | jimmyadg     |http://jimmyadg.github.io
 Li Yang     | yangl395     |http://yangl395.github.io
 Luis Huiza    | levitaar | https://levitaar.github.io
+Johnny Dunn | jddunn | https://jddunn.github.io
